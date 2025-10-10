@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./WeatherApp.css";
 
-export default function WeatherApp() {
+export default function App() {
   const [city, setCity] = useState("");
   const [unit, setUnit] = useState("metric");
   const [weatherData, setWeatherData] = useState(null);
