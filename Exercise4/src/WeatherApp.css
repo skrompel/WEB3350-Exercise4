@@ -1,0 +1,141 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e2a38, #3b4c5a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.weather-container {
+  /* max-width: 420px; */
+  width: 100%;
+  padding: 25px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.weather-container h1 {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+.form-section {
+  margin-bottom: 25px;
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.city-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  color: #333;
+  font-size: 1rem;
+}
+
+.city-input:focus {
+  outline: none;
+  border-color: #4fa3d1;
+}
+
+.search-btn {
+  padding: 10px 16px;
+  border: none;
+  background-color: #4fa3d1;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+  background-color: #3c8bbd;
+}
+
+.unit-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.unit-group label {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.unit-select {
+  padding: 8px 12px;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  color: #333;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.unit-select:focus {
+  outline: none;
+  border-color: #4fa3d1;
+}
+
+.loading {
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin: 20px 0;
+}
+
+.error-message {
+  background-color: rgba(255, 77, 77, 0.2);
+  border: 1px solid #ff4d4d;
+  border-radius: 8px;
+  padding: 12px;
+  color: #ffcccc;
+  margin: 15px 0;
+}
+
+.weather-result {
+  margin-top: 30px;
+  padding: 18px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+  color: #f0f0f0;
+}
+
+.weather-result h2 {
+  font-size: 1.3em;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.weather-result p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.weather-icon {
+  display: block;
+  margin: 15px auto;
+  width: 80px;
+  height: 80px;
+}
